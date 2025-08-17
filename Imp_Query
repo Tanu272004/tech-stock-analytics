@@ -1,0 +1,24 @@
+-- - Find the most volatile stock (based on standard deviation of daily returns)
+WITH msft_returns AS (
+    SELECT (Close - LAG(Close) OVER (ORDER BY Date)) / LAG(Close) OVER (ORDER BY Date) AS daily_return
+    FROM msft_stock
+),
+aapl_returns AS (
+    SELECT (Close - LAG(Close) OVER (ORDER BY Date)) / LAG(Close) OVER (ORDER BY Date) AS daily_return
+    FROM aapl_stock
+),
+goog_returns AS (
+    SELECT (Close - LAG(Close) OVER (ORDER BY Date)) / LAG(Close) OVER (ORDER BY Date) AS daily_return
+    FROM goog_stock
+),
+volatility AS (
+    SELECT 'Microsoft' AS Stock, STDDEV_SAMP(daily_return) AS Volatility FROM msft_returns
+    UNION ALL
+    SELECT 'Apple', STDDEV_SAMP(daily_return) FROM aapl_returns
+    UNION ALL
+    SELECT 'Google', STDDEV_SAMP(daily_return) FROM goog_returns
+)
+SELECT Stock, Volatility
+FROM volatility
+ORDER BY Volatility DESC
+LIMIT 1;

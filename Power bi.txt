@@ -1,0 +1,79 @@
+Power BI visualizations step by step.
+
+1️⃣ Time Series Trends
+
+Visual: Line Chart
+
+Purpose: Show stock price trends over time.
+
+Data: Date on X-axis, Close on Y-axis, one line per stock (use color for stock).
+
+MAANG Insight: Compare multiple stocks in one chart. Quick observation of growth, volatility, and long-term trends.
+
+2️⃣ Daily Returns / Volatility
+
+Visual: Column Chart / Area Chart
+
+Purpose: Show day-to-day % change or daily return.
+
+Data: Date on X-axis, Daily_Return on Y-axis, one color per stock.
+
+MAANG Insight: Identify high volatility periods, risk exposure, sudden drops.
+
+3️⃣ Top Drops / Gains
+
+Visual: Table or Bar Chart
+
+Purpose: Highlight worst/best daily drops or gains.
+
+Data: Date, Daily_Change, Close
+
+MAANG Insight: Instantly see critical risk days. Can be sorted descending/ascending for top N.
+
+4️⃣ Moving Averages
+
+Visual: Line Chart (overlay on stock price)
+
+Purpose: Show trends and smoothing.
+
+Data: Date on X-axis, Close and 7-Day_MA on Y-axis
+
+MAANG Insight: Detect trend direction, crossovers (buy/sell signals).
+
+5️⃣ Correlation Heatmap
+
+Visual: Matrix or Heatmap
+
+Purpose: Show correlation between stocks.
+
+Data: Correlation values between stock pairs.
+
+MAANG Insight: Quickly identify which stocks move together. Useful for portfolio diversification.
+
+6️⃣ Volatility Comparison
+
+Visual: Bar Chart or KPI Cards
+
+Purpose: Compare stock volatility.
+
+Data: Stock on X-axis, Volatility on Y-axis.
+
+MAANG Insight: Spot the riskiest stock at a glance.
+
+7️⃣ Custom Filters & Slicers
+
+Visuals: Date slicer, Stock selector, Moving Average period selector
+
+Purpose: Make dashboard interactive.
+
+MAANG Insight: Users can drill down by time, stock, or metric. Shows a polished, user-friendly design.
+
+Extra MAANG Touch
+
+Add conditional formatting: color drops red, gains green.
+
+Use tooltips: show Volume, Daily_Return, 7-day MA when hovering over a point.
+
+Use dynamic titles: “Top 10 worst drops in {selected stock}”.
+
+💡 Pro Tip: Keep the dashboard clean and focused. Less clutter, more actionable insights.
